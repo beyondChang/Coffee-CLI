@@ -1197,6 +1197,11 @@
    "output": 15,
    "cache_read": 0.3
   },
+  "kimi/kimi-k3.1-pro": {
+   "input": 1.945924,
+   "output": 10.178681,
+   "cache_read": 0.194592
+  },
   "kimi/kimi-k3.1-pro-highspeed": {
    "input": 3.895136,
    "output": 20.374556,
@@ -1328,6 +1333,11 @@
    "input": 0.149813,
    "output": 0.599252,
    "cache_read": 0.014981
+  },
+  "minimax/minimax-m4": {
+   "input": 0.748432,
+   "output": 2.99373,
+   "cache_read": 0.044906
   },
   "ministral-14b-2512": {
    "input": 0.2,
@@ -1686,11 +1696,17 @@
    "output": 0.47,
    "cache_read": 0.016
   },
+  "qwen4-35b-a3b": {
+   "input": 0.06,
+   "output": 0.36,
+   "cache_read": 0.003,
+   "cache_write": 0.075
+  },
   "qwen4-max": {
-   "input": 1.5,
-   "output": 4.5,
-   "cache_read": 0.075,
-   "cache_write": 1.875
+   "input": 1.413,
+   "output": 4.24,
+   "cache_read": 0.071,
+   "cache_write": 1.767
   },
   "siliconflow/deepseek-r1-0528": {
    "input": 0.5,
@@ -1747,6 +1763,11 @@
    "input": 0.202247,
    "output": 1.213485,
    "cache_read": 0.040449
+  },
+  "stepfun/step-5": {
+   "input": 1.047805,
+   "output": 2.99373,
+   "cache_read": 0.104781
   },
   "text-embedding-3-large": {
    "input": 0.13,
@@ -1806,6 +1827,16 @@
    "input": 0.11985,
    "output": 0.419476,
    "cache_read": 0.034457
+  },
+  "zhipu/glm-5.3-flashx": {
+   "input": 0.299373,
+   "output": 1.047805,
+   "cache_read": 0.085321
+  },
+  "zhipu/glm-5.4": {
+   "input": 1.198775,
+   "output": 4.195713,
+   "cache_read": 0.299694
   }
  }
 }
