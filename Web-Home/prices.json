@@ -6,6 +6,11 @@
    "output": 0.225093,
    "cache_read": 0.015006
   },
+  "antdigital/ling-3.2-air": {
+   "input": 0.299153,
+   "output": 0.897458,
+   "cache_read": 0.059831
+  },
   "claude-fable-5": {
    "input": 10,
    "output": 50,
@@ -213,13 +218,13 @@
    "cache_read": 0.01781,
    "tiers": [
     {
-     "size": 32000,
+     "size": 32768,
      "input": 0.13359,
      "output": 0.80154,
      "cache_read": 0.02672
     },
     {
-     "size": 128000,
+     "size": 131072,
      "input": 0.26718,
      "output": 1.60308,
      "cache_read": 0.05344
@@ -232,13 +237,13 @@
    "cache_read": 0.00594,
    "tiers": [
     {
-     "size": 32000,
+     "size": 32768,
      "input": 0.05937,
      "output": 0.59374,
      "cache_read": 0.01187
     },
     {
-     "size": 128000,
+     "size": 131072,
      "input": 0.11875,
      "output": 1.18747,
      "cache_read": 0.02375
@@ -251,13 +256,13 @@
    "cache_read": 0.095,
    "tiers": [
     {
-     "size": 32000,
+     "size": 32768,
      "input": 0.71248,
      "output": 3.56241,
      "cache_read": 0.1425
     },
     {
-     "size": 128000,
+     "size": 131072,
      "input": 1.42496,
      "output": 7.12482,
      "cache_read": 0.28499
@@ -290,7 +295,7 @@
    "cache_read": 0.02375,
    "tiers": [
     {
-     "size": 32000,
+     "size": 32768,
      "input": 0.17812,
      "output": 0.8906,
      "cache_read": 0.02375
@@ -1665,25 +1670,25 @@
    "cache_write": 3.125
   },
   "qwen3.7-plus": {
-   "input": 0.4,
-   "output": 1.6,
-   "cache_read": 0.08,
-   "cache_write": 0.5,
+   "input": 0.276,
+   "output": 1.101,
+   "cache_read": 0.056,
+   "cache_write": 0.344,
    "tiers": [
     {
      "size": 256000,
-     "input": 1.2,
-     "output": 4.8,
-     "cache_read": 0.24,
-     "cache_write": 1.5
+     "input": 0.826,
+     "output": 3.301,
+     "cache_read": 0.166,
+     "cache_write": 1.032
     }
    ]
   },
   "qwen3.8-flash": {
-   "input": 0.15,
-   "output": 0.47,
-   "cache_read": 0.016,
-   "cache_write": 0.2
+   "input": 0.113,
+   "output": 0.382,
+   "cache_read": 0.014,
+   "cache_write": 0.177
   },
   "qwen3.8-max": {
    "input": 2,
@@ -1784,6 +1789,20 @@
   "tongyi-intent-detect-v3": {
    "input": 0.058,
    "output": 0.144
+  },
+  "vanchin/deepseek-v4-pro": {
+   "input": 1.796238,
+   "output": 3.592476,
+   "cache_read": 0.149686
+  },
+  "vanchin/deepseek-v4-pro-0813": {
+   "input": 1.347178,
+   "output": 4.041535
+  },
+  "vanchin/deepseek-v4.1-flash": {
+   "input": 0.299373,
+   "output": 1.197492,
+   "cache_read": 0.005987
   },
   "voxtral-small-2507": {
    "input": 0.1,
