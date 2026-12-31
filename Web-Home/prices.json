@@ -7,9 +7,9 @@
    "cache_read": 0.015006
   },
   "antdigital/ling-3.2-air": {
-   "input": 0.299153,
-   "output": 0.897458,
-   "cache_read": 0.059831
+   "input": 0.074786,
+   "output": 0.224359,
+   "cache_read": 0.014957
   },
   "claude-fable-5": {
    "input": 10,
@@ -1281,6 +1281,12 @@
    "output": 10.18071,
    "cache_read": 0.19463
   },
+  "kimi-k3-2-flash-261221": {
+   "input": 0.29888,
+   "output": 1.19553,
+   "cache_read": 0.00598,
+   "cache_write": 0.29888
+  },
   "kimi-k3.1-pro": {
    "input": 2,
    "output": 10,
@@ -1297,6 +1303,12 @@
    "input": 4,
    "output": 20,
    "cache_read": 0.2
+  },
+  "kimi-k3.2-flash": {
+   "input": 0.3,
+   "output": 1.2,
+   "cache_read": 0.006,
+   "cache_write": 0.3
   },
   "kimi/kimi-k3": {
    "input": 3,
